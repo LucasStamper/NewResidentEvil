@@ -1,38 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="weapon.css">
-    <title>Weapon List</title>
+    <title>Resident Evil Wiki | Arsenal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <nav class="navbar">
-            <ul class="nav-links">
-                <li class="nav-link">
-                    <a href="Accueil.html">Accueil</a>
-                </li>
-                <li class="nav-link services">
-                    <a href="#">Services
-                        <span class="material-icons dropdown-icon">
-                            ▲
-                        </span>
-                    </a>
-                    <ul class="drop-down">
-                        <li><a href="melee.html">Melee Weapons</a></li>
-                        <li><a href="#">Guns</a></li>
-                        <li><a href="">SMG's</a></li>
-                    </ul>
-                </li>
-                <li class="nav-link">
-                    <a href="#">About</a>
-                </li>
-                <li class="nav-link">
-                    <a href="#">Contact</a>
-                </li>
-            </ul>
-        </nav>
-    </div>
+
+    <nav>
+        <div class="logo"><img src="Assets/LogoRE.png" height="40"></div>
+        <ul class="nav-links">
+            <li><a href="Accueil.html">Accueil</a></li>
+            <li class="dropdown">
+                <a href="weapon.html" style="color: var(--primary-red);">Armes ▼</a>
+                <ul class="dropdown-content">
+                    <li><a href="melee.html">Armes de Mêlée</a></li>
+                    <li><a href="gun.html">Armes de Poing</a></li>
+                    <li><a href="#">Fusils & SMGs</a></li>
+                    <li><a href="#">Armes Spéciales</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Personnages</a></li>
+            <li><a href="#">Archives</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Arsenal & Équipement</h1>
+        <p>Inventaire complet des ressources offensives répertoriées.</p>
+    </section>
+
+    <main class="category-grid">
+        <a href="melee.html" class="category-card">
+            <img src="Assets/bg-melee.jpg" alt="Melee">
+            <span>Mêlée (Couteaux, etc.)</span>
+        </a>
+
+        <a href="gun.html" class="category-card">
+            <img src="Assets/bg-handguns.jpg" alt="Handguns">
+            <span>Armes de Poing</span>
+        </a>
+
+        <a href="#" class="category-card">
+            <img src="Assets/bg-smg.jpg" alt="SMG">
+            <span>Mitraillettes & Fusils</span>
+        </a>
+    </main>
+
 </body>
 </html>

@@ -1,109 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resident Evil Wiki</title>
-    <link rel="stylesheet" href="Acceuil.css">
-    <script src='Acceuil.js'></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-        crossorigin="anonymous"></script>
+    <title>Resident Evil Wiki | Accueil</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <script src="Acceuil.js"></script>
-    <header>
 
+    <nav>
+        <div class="logo"><img src="Assets/LogoRE.png" height="40"></div>
+        <ul>
+            <li><a href="Accueil.html">Accueil</a></li>
+            <li><a href="weapon.html">Armes</a></li>
+            <li><a href="#">Personnages</a></li>
+            <li><a href="#">Archives</a></li>
+        </ul>
+    </nav>
 
+    <section class="hero">
+        <h1>Resident Evil Wiki</h1>
+        <p>Sélectionnez un titre pour explorer les archives de l'Umbrella Corp.</p>
+    </section>
 
-        <div class="nav">
-            <nav>
-                <ul class="sidebar">
-                    <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26"
-                                viewBox="0 -960 960 960" width="26" fill="#000000">
-                                <path
-                                    d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z" />
-                            </svg></a></li>
-                    <li><a href="#">Characters</a></li>
-                    <li><a href="weapon.html">Weapons</a></li>
-                    <li><a href="#">Collectibles</a></li>
-                    <li><a href="#">Lores</a></li>
-                    <li><a href="#">Contact</a></li>
-                </ul>
-                <ul>
-                    <li class="hideOnMobile"><a href="#"><img src="Assets/LogoRE.png" alt="LogoResidentEvil"
-                                width="50px" height="50px"></a></li>
-                    <li class="hideOnMobile"><a href="weapon.html">Weapons</a></li>
-                    <li class="hideOnMobile"><a href="#">Collectibles</a></li>
-                    <li class="hideOnMobile"><a href="#">Lores</a></li>
-                    <li class="hideOnMobile"><a href="#">Characters</a></li>
-                    <li onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26"
-                                viewBox="0 -960 960 960" width="26" fill="#000000">
-                                <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z" />
-                            </svg></a></li>
-                </ul>
-            </nav>
-        </div>
-        <div class="container">
-            <h1>Resident Evil Wiki</h1>
+    <main class="game-grid">
+        <a href="RE0.html" class="game-card">
+            <img src="Assets/re0-icon.png" alt="Resident Evil 0">
+        </a>
 
+        <a href="RE2.html" class="game-card">
+            <img src="Assets/re2og-icon.png" alt="Resident Evil 2">
+        </a>
 
-            <div class="header">
-                <h2 class="text-center text-lg/8 font-semibold text-gray-900">All Resident Evil :</h2>
-                <div>
-                    <a href="RE0.html">
-                        <img class="RE0" src="Assets/resident_evil_0_icon_by_ryangl80_di5izg8.png" alt="RE0 pict"
-                            width="158" height="158">
-                    </a>
-                </div>
-                <a href="RE2.html">
-                    <img class="RE2" src="Assets/resident_evil_2_icon_v2_by_andonovmarko_d881usc.png" alt="Reform"
-                        width="158" height="158">
-                </a>
-                <a href="RE3.html">
-                    <img class="RE3" src="Assets/resident_evil_3_nemesis_icon_by_residentevil2023_dh62plc.png"
-                        alt="Tuple" width="158" height="158">
-                </a>
-                <a href="RE4.html">
-                    <img class="RE4" src="Assets/residentevil4.png" alt="SavvyCal" width="158" height="158">
-                </a>
-                <a href="RE5.html">
-                    <img class="RE5" src="Assets/Resident Evil 5 1.png" alt="Statamic" width="158" height="158">
-                </a>
-                <a href="RE6.html">
-                    <img class="RE6" src="Assets/d7w1q4g-868f9ac5-b129-4e99-9ca3-fd07f10fc2f8.png" alt="Statamic"
-                        width="158" height="158">
-                </a>
-                <a href="RE7.html">
-                    <img class="RE7" src="Assets/resident_evil_7___biohazard_icon_by_andonovmarko_datgxhs.png"
-                        alt="Statamic" width="158" height="158">
-                </a>
-                <a href="RE8.html">
-                    <img class="RE8" src="Assets/resident_evil_8___village_icon_by_cedry2kio_dezfwnw.png" alt="Statamic"
-                        width="158" height="158">
-                </a>
-                <a href="RE9.html">
-                    <img class="RE8" src="Assets/Comingsoon.png" alt="Statamic" width="158" height="158">
-                </a>
-            </div>
-        </div>
-    </header>
-    <footer>
+        <a href="RE3.html" class="game-card">
+            <img src="Assets/re3neme-icon.png" alt="Resident Evil 3">
+        </a>
 
-    </footer>
-    <script>
-        function showSidebar() {
-            const sidebar = document.querySelector('.sidebar')
-            sidebar.style.display = 'flex'
-        }
+        <a href="RE4.html" class="game-card">
+            <img src="Assets/re4-icon.png" alt="Resident Evil 4">
+        </a>
 
-        function hideSidebar() {
-            const sidebar = document.querySelector('.sidebar')
-            sidebar.style.display = 'none'
-        }
-    </script>
+        <a href="RE5.html" class="game-card">
+            <img src="Assets/re5-icon.png" alt="Resident Evil 5">
+        </a>
+
+        <a href="RE6.html" class="game-card">
+            <img src="Assets/re6-icon.png" alt="Resident Evil 6">
+        </a>
+
+        <a href="RE7.html" class="game-card">
+            <img src="Assets/re7-icon.png" alt="Resident Evil 7">
+        </a>
+
+        <a href="RE8.html" class="game-card">
+            <img src="Assets/re8-icon.png" alt="Resident Evil Village">
+        </a>
+
+        <a href="RE9.html" class="game-card">
+            <img src="Assets/Comingsoon.png" alt="Resident Evil 9 - Bientôt disponible">
+        </a>
+    </main>
+
 </body>
 
 </html>

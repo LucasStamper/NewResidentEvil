@@ -1,477 +1,270 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="Acceuil.css">
-    <script> src = "Acceuil.js" </script>
-    <link rel="shortcut icon" href="Assets/LogoRE.png">
+    <title>Resident Evil Wiki | Inventaire de Mêlée</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
 </head>
-
 <body>
-    <div class="nav">
-        <nav>
-            <ul class="sidebar">
-                <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26"
-                            viewBox="0 -960 960 960" width="26" fill="#000000">
-                            <path
-                                d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z" />
-                        </svg></a></li>
-                <li><a href="#">Characters</a></li>
-                <li><a href="#">Weapons</a></li>
-                <li><a href="#">Collectibles</a></li>
-                <li><a href="#">Lores</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-            <ul>
-                <li class="hideOnMobile"></li> <a href="#">.</a></li>
-                <li class="hideOnMobile"><a href="#">Weapons</a></li>
-                <li class="hideOnMobile"><a href="#">Collectibles</a></li>
-                <li class="hideOnMobile"><a href="#">Lores</a></li>
-                <li class="hideOnMobile"><a href="#">Characters</a></li>
-                <li onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26"
-                            viewBox="0 -960 960 960" width="26" fill="#000000">
-                            <path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z" />
-                        </svg></a></li>
-            </ul>
-        </nav>
-    </div>
 
-    <h1>Melee Weapons</h1>
+    <nav>
+        <div class="logo"><img src="Assets/LogoRE.png" height="40"></div>
+        <ul class="nav-links">
+            <li><a href="Accueil.html">Accueil</a></li>
+            <li class="dropdown">
+                <a href="weapon.html" style="color: var(--primary-red);">Armes ▼</a>
+                <ul class="dropdown-content">
+                    <li><a href="melee.html">Armes de Mêlée</a></li>
+                    <li><a href="gun.html">Armes de Poing</a></li>
+                    <li><a href="#">Fusils & SMGs</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Personnages</a></li>
+            <li><a href="#">Archives</a></li>
+        </ul>
+    </nav>
 
-    <div class="gallery">
+    <section class="hero">
+        <h1>Melee Weapons Database</h1>
+        <p>Inventaire classé par zone d'opération (Chronologie des jeux).</p>
+    </section>
+
+    <main class="inventory-container">
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 0</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/Knife1.png" alt="Knife RE0"></div>
+                    <div class="weapon-info"><h3>Knife</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 1 & Remake</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/knife2-removebg-preview.png" alt="Knife 1996"></div>
+                    <div class="weapon-info"><h3>Knife (1996)</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/survival-knife-chriss-removebg-preview.png" alt="Chris Knife"></div>
+                    <div class="weapon-info"><h3>Survival Knife (Chris)</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/survival-knife-jills-removebg-preview.png" alt="Jill Knife"></div>
+                    <div class="weapon-info"><h3>Survival Knife (Jill)</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 2 & Remake</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/combat-knife-re2-removebg-preview.png" alt="Combat Knife"></div>
+                    <div class="weapon-info"><h3>Combat Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/combat-knife-infinite-re2-removebg-preview.png" alt="Infinite Knife"></div>
+                    <div class="weapon-info"><h3>Infinite Knife</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 3 & Remake</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/knife-re3-removebg-preview.png" alt="Knife RE3"></div>
+                    <div class="weapon-info"><h3>Knife (Classic)</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/hot-dogger-re3.png" alt="Hot Dogger"></div>
+                    <div class="weapon-info"><h3>Hot Dogger (Remake)</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 4 & Remake</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/combat-knife-re4-removebg-preview.png" alt="Leon Knife"></div>
+                    <div class="weapon-info"><h3>Combat Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/fighting-knife-re4-removebg-preview.png" alt="Fighting Knife"></div>
+                    <div class="weapon-info"><h3>Fighting Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/primal-knife-re4-removebg-preview.png" alt="Primal Knife"></div>
+                    <div class="weapon-info"><h3>Primal Knife</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 5</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/combat-knife-re5.png" alt="Knife RE5"></div>
+                    <div class="weapon-info"><h3>Combat Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/stun-rod-re5.png" alt="Stun Rod RE5"></div>
+                    <div class="weapon-info"><h3>Stun Rod</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 6</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/survival-knife-re6-removebg-preview.png" alt="Chris RE6"></div>
+                    <div class="weapon-info"><h3>Survival Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/combat-knife-re6-removebg-preview.png" alt="Leon RE6"></div>
+                    <div class="weapon-info"><h3>Combat Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/stun-rod-re6-removebg-preview.png" alt="Sherry RE6"></div>
+                    <div class="weapon-info"><h3>Stun Rod</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil 7</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/knife-re7-removebg-preview.png" alt="Knife RE7"></div>
+                    <div class="weapon-info"><h3>Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/circular-saw-re7.png" alt="Saw"></div>
+                    <div class="weapon-info"><h3>Circular Saw</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/amg-78-Gauntlet-re7.png" alt="AMG78"></div>
+                    <div class="weapon-info"><h3>AMG-78 Gauntlet</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+            <h2 class="game-title">Resident Evil Village</h2>
+            <div class="weapon-grid">
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/knife-re8.png" alt="Knife"></div>
+                    <div class="weapon-info"><h3>Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/karambit-knife-removebg-preview.png" alt="Karambit"></div>
+                    <div class="weapon-info"><h3>Karambit Knife</h3></div>
+                </div>
+                <div class="weapon-card">
+                    <div class="weapon-img-container"><img src="Assets/lz-answerer-re8.png" alt="LZ"></div>
+                    <div class="weapon-info"><h3>LZ Answerer</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-block">
+    <h2 class="game-title">Archives : Armes Spéciales & Magnums</h2>
+    <p style="padding: 0 15px 20px; color: #888; font-style: italic;">
+        Note : Cette section répertorie les armes utilisant des munitions de gros calibre ou des prototypes de haute puissance.
+    </p>
+
+    <div class="weapon-grid">
         
-        <div class="content">
-            <img src="Assets/Knife1.png" alt="Couteau Resident Evil 0">
-            <h3>Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 0</li>
-                <li></li>
-            </ul>
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/magnum-re0.png" alt="Magnum RE0"></div>
+            <div class="weapon-info">
+                <h3>Magnum Revolver</h3>
+                <span class="game-tag">Resident Evil 0</span>
+            </div>
         </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/knife2-removebg-preview.png" alt="Couteau RE(1996)">
-            <h3>Knife</h3>
-            <ul>
-                <li>Game : Resident Evil (1996) </li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/survival-knife-chriss-removebg-preview.png" alt="Chris Survival Knife">
-            <h3>Survival Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Remake (2002)</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/survival-knife-jills-removebg-preview.png" alt="Jill Survival Knife">
-            <h3>Survival Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Remake (2002)</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/knife2-removebg-preview.png" alt="Leon Knife">
-            <h3>Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 2</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/combat-knife-re2-removebg-preview.png" alt="Leon Combat Knife">
-            <h3>Combat Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 2 [Remake]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/combat-knife-infinite-re2-removebg-preview.png" alt="Combat Knife Infinite re2">
-            <h3>Combat Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 2 [Remake]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/knife-re3-removebg-preview.png" alt="Knife RE3 Nemesis">
-            <h3>Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 3 [Nemesis]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/knife-regaiden-removebg-preview.png" alt="Knife RE Gaiden">
-            <h3>Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Gaiden</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/folding-knife-reoutb-removebg-preview.png" alt="Folding Knife">
-            <h3>Folding Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li> </li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/butcher-knife-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Butcher Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/survival-knife-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Survival Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/iron-pipe-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Iron Pipe</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/curved-iron-pipe-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Curved Iron Pipe</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/hammer-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Hammer</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/stun-rod-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Stun-Rod</h3>
-            <ul>
-                <li>Game : Resident Evil OutBreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/scrub-brush-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Scrub Brush</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/long-pole-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Long Pole</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/wooden-pole-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Wooden Pole</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/spear-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Spear</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/crutch-reoutb-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Crutch</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/axe-reoutb2-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Axe</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak [Vol.2]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/stun-gun-reoutb2-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Stun Gun</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/square-timber-reoutb2-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Square Timber</h3>
-            <ul>
-                <li>Game : Resident Evil Outbreak</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/combat-knife-codeveroX-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Combat Knife</h3>
-            <ul>
-                <li>Game : Code Veronica X</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/combat-knife-re4-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Combat Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 4 [Remake]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/kitchen-knife-re4-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Kitchen Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 4 [Remake]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/boot-knife-re4-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>First Weapons</h3>
-            <ul>
-                <li>Game : Resident Evil 4 [Remake]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/fighting-knife-re4-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>First Weapons</h3>
-            <ul>
-                <li>Game : Resident Evil 4 [Remake]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/primal-knife-re4-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Primal Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 4 [Remake]</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/meat-grinder-rerev2-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Meat Grinder</h3>
-            <ul>
-                <li>Game : Resident Evil Revelation 2</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/short-sword-rerev2-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Short Sword</h3>
-            <ul>
-                <li>Game : Resident Evil Revelation 2</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/katana-rerev2-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Katana</h3>
-            <ul>
-                <li>Game : Resident Evil Revelation 2</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/survival-knife-re6-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Survival Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 6</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/combat-knife-re6-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Combat Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 6</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/stun-rod-re6-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Stun Rod</h3>
-            <ul>
-                <li>Game : Resident Evil 6</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/knife-re7-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 7</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/survival-knife-re7-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Survival Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 7</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/axe-re7-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Survival Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 7</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/crowbar-re7-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Crowbar</h3>
-            <ul>
-                <li>Game : Resident Evil 7</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/survival-knife-re7-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Survival Knife</h3>
-            <ul>
-                <li>Game : Resident Evil 7</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/knife-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Village</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-    <div class="gallery">
-        <div class="content">
-            <img src="Assets/karambit-knife-removebg-preview.png" alt="Pistolet HandGun">
-            <h3>Karambit Knife</h3>
-            <ul>
-                <li>Game : Resident Evil Village</li>
-                <li></li>
-            </ul>
-        </div>
-    </div>
-</body>
 
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/colt-python-re1.png" alt="Colt Python"></div>
+            <div class="weapon-info">
+                <h3>Colt Python</h3>
+                <span class="game-tag">RE 1 Remake</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/lightning-hawk-re2.png" alt="Lightning Hawk"></div>
+            <div class="weapon-info">
+                <h3>Lightning Hawk</h3>
+                <span class="game-tag">RE 2 Remake</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/magnum-re3.png" alt=".44 Magnum"></div>
+            <div class="weapon-info">
+                <h3>.44 Magnum</h3>
+                <span class="game-tag">RE 3 Remake</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/broken-butterfly-re4.png" alt="Broken Butterfly"></div>
+            <div class="weapon-info">
+                <h3>Broken Butterfly</h3>
+                <span class="game-tag">RE 4 Remake</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/m500-re5.png" alt="S&W M500"></div>
+            <div class="weapon-info">
+                <h3>S&W M500</h3>
+                <span class="game-tag">Resident Evil 5</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/elephant-killer-re6.png" alt="Elephant Killer"></div>
+            <div class="weapon-info">
+                <h3>Elephant Killer</h3>
+                <span class="game-tag">Resident Evil 6</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/magnum-re7.png" alt=".44 Magnum RE7"></div>
+            <div class="weapon-info">
+                <h3>.44 Magnum</h3>
+                <span class="game-tag">Resident Evil 7</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/stake-re8.png" alt="S.T.A.K.E."></div>
+            <div class="weapon-info">
+                <h3>S.T.A.K.E.</h3>
+                <span class="game-tag">RE Village (Bonus)</span>
+            </div>
+        </div>
+
+        <div class="weapon-card">
+            <div class="weapon-img-container"><img src="Assets/rocket-pistol-re8.png" alt="Rocket Pistol"></div>
+            <div class="weapon-info">
+                <h3>Rocket Pistol</h3>
+                <span class="game-tag">RE Village (Unlockable)</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    </main>
+</body>
 </html>

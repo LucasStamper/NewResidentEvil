@@ -1,0 +1,428 @@
+:root {
+    --bg-color: #0d0d0d;
+    --accent-red: #cc0000;
+    --dark-red: #660000;
+    --text-color: #e0e0e0;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- NAVIGATION MODERNE --- */
+nav {
+    background: rgba(0, 0, 0, 0.9);
+    border-bottom: 2px solid var(--accent-red);
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent-red);
+    text-shadow: 0 0 8px var(--accent-red);
+}
+
+/* --- HERO SECTION (ACCUEIL) --- */
+.hero {
+    /* Chemin vers ton image de fond */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('Assets/background-web-re.png');
+
+    /* L'image couvrira toute la section sans se déformer */
+    background-size: cover;
+
+    /* Centre l'image pour que le milieu soit toujours visible */
+    background-position: center;
+
+    /* Fixe une hauteur pour cette section (ajuste selon tes besoins) */
+    min-height: 400px;
+
+    /* Centre le texte à l'intérieur verticalement et horizontalement */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    /* Optionnel : ajoute une petite bordure rouge en bas pour rester dans le thème */
+    border-bottom: 3px solid var(--primary-red);
+
+    text-align: center;
+    color: white;
+}
+
+/* --- STYLE DU TITRE RESIDENT EVIL (HERO) --- */
+.hero h1 {
+    /* 1. Typographie Impactante */
+    font-family: 'Special Elite', cursive;
+    /* Police grasse et blocky */
+    font-size: 5rem;
+    /* Très grand */
+    text-transform: uppercase;
+    /* Toujours en majuscules pour un effet logo */
+    letter-spacing: 12px;
+    /* Espacement large pour un look cinématique */
+    margin-bottom: 10px;
+
+    /* 2. Effet de Texture (Dégradé métallique/sanglant) */
+    /* On crée un dégradé du blanc (haut) vers le gris métallique, puis le rouge sombre (bas) */
+    background: linear-gradient(to bottom,
+            #ffffff 20%,
+            #a0a0a0 40%,
+            var(--primary-red) 50%,
+            #400000 80%);
+
+    /* On applique le dégradé UNIQUEMENT au texte */
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    /* On rend la couleur de base du texte transparente pour voir le dégradé derrière */
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    /* Fallback pour les anciens navigateurs */
+
+    /* 3. Effets d'Ombre et de Lueur (Horreur) */
+    /* Mix d'ombres portées noires pour le relief et de lueurs rouges pour le côté dangereux */
+    text-shadow:
+        3px 3px 0px #000000,
+        /* Ombre portée dure noire (relief) */
+        0 0 10px rgba(204, 0, 0, 0.7),
+        /* Lueur rouge interne/externe */
+        0 0 25px rgba(204, 0, 0, 0.5);
+    /* Halo rouge plus large */
+
+    /* Petit ajustement pour la lisibilité sur l'image de fond */
+    filter: drop-shadow(0px 4px 2px rgba(0, 0, 0, 0.8));
+}
+
+h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+    background: linear-gradient(to bottom, #fff, #888);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+/* --- GRILLE DE JEUX (ACCUEIL) --- */
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.game-card {
+    position: relative;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.game-card img {
+    width: 100%;
+    filter: grayscale(80%);
+    transition: 0.5s;
+    border-radius: 4px;
+}
+
+.game-card:hover {
+    transform: scale(1.1);
+    z-index: 10;
+}
+
+.game-card:hover img {
+    filter: grayscale(0%);
+    border: 1px solid var(--accent-red);
+    box-shadow: 0 0 20px var(--accent-red);
+}
+
+/* --- GALERIE D'ARMES (MELEE/WEAPONS) --- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.content {
+    background: var(--glass);
+    border-left: 4px solid var(--accent-red);
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+    transition: 0.3s;
+}
+
+.content:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-5px);
+}
+
+.content img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* --- AJOUTS POUR LE MENU DÉROULANT --- */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #111;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.5);
+    border: 1px solid var(--primary-red);
+    z-index: 1;
+    top: 100%;
+}
+
+.dropdown-content li {
+    width: 100%;
+    padding: 0;
+}
+
+.dropdown-content a {
+    padding: 12px 16px;
+    display: block;
+    text-transform: none;
+    border-bottom: 1px solid #222;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: var(--primary-red);
+    color: white;
+}
+
+/* --- STYLE SPÉCIFIQUE POUR LES CATÉGORIES D'ARMES --- */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-card {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+    border: 1px solid #333;
+    display: flex;
+    align-items: flex-end;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.category-card:hover {
+    border-color: var(--primary-red);
+    box-shadow: 0 0 20px rgba(157, 10, 14, 0.3);
+}
+
+.category-card img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    filter: brightness(0.4) grayscale(0.5);
+    transition: 0.5s;
+}
+
+.category-card:hover img {
+    filter: brightness(0.7) grayscale(0);
+    transform: scale(1.05);
+}
+
+.category-card span {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* --- GRILLE D'INVENTAIRE --- */
+.weapon-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.weapon-card {
+    background: rgba(20, 20, 20, 0.8);
+    border: 1px solid #333;
+    border-top: 3px solid var(--primary-red);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.weapon-card:hover {
+    transform: translateY(-5px);
+    background: #1a1a1a;
+    border-color: var(--primary-red);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.weapon-img-container {
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background: radial-gradient(circle, #222 0%, #0a0a0a 100%);
+}
+
+.weapon-img-container img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: 0.5s;
+}
+
+.weapon-card:hover img {
+    transform: scale(1.1);
+}
+
+.weapon-info {
+    padding: 15px;
+    text-align: center;
+}
+
+.weapon-info h3 {
+    font-size: 1.1rem;
+    color: #fff;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.game-tag {
+    font-size: 0.8rem;
+    color: var(--primary-red);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* --- CONTENEUR GLOBAL --- */
+.inventory-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* --- BLOC PAR JEU --- */
+.game-block {
+    margin-bottom: 60px;
+    /* Espace entre les jeux */
+    border-top: 1px solid #222;
+    padding-top: 20px;
+}
+
+.game-title {
+    color: var(--primary-red);
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+    padding-left: 15px;
+    border-left: 5px solid var(--primary-red);
+}
+
+/* --- GRILLE D'ARMES À L'INTÉRIEUR DU BLOC --- */
+.weapon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+
+
+/* --- CARTE D'ARME ÉPURÉE --- */
+.weapon-card {
+    background: #111;
+    border: 1px solid #333;
+    transition: 0.3s ease-in-out;
+}
+
+.weapon-card:hover {
+    border-color: var(--primary-red);
+    transform: translateY(-5px);
+}
+
+.weapon-img-container {
+    height: 150px;
+    background: #050505;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.weapon-img-container img {
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+}
+
+.weapon-info {
+    padding: 15px;
+    text-align: center;
+    background: #111;
+}
+
+.weapon-info h3 {
+    font-size: 0.9rem;
+    color: #fff;
+    text-transform: uppercase;
+}
