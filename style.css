@@ -54,6 +54,69 @@ nav a:hover {
     text-shadow: 0 0 8px var(--accent-red);
 }
 
+footer {
+    background-color: #1a1a1a; /* Un gris très sombre, presque noir */
+    color: #ffffff;
+    padding: 40px 0 20px 0;
+    margin-top: 50px;
+    border-top: 3px solid #8b0000; /* Une ligne rouge sang pour le rappel RE */
+    font-family: 'Special Elite', cursive;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    min-width: 250px;
+}
+
+.footer-section h4 {
+    color: #8b0000;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+}
+
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #ff0000;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 0.8em;
+}
+
+.warning {
+    color: #ff0000;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
 /* --- HERO SECTION (ACCUEIL) --- */
 .hero {
     /* Chemin vers ton image de fond */
@@ -258,7 +321,7 @@ h1 {
 }
 
 .category-card:hover {
-    border-color: var(--primary-red);
+    border-color: var(--accent-red);
     box-shadow: 0 0 20px rgba(157, 10, 14, 0.3);
 }
 
